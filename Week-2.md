@@ -1,1 +1,40 @@
-week2
+WEEK2
+
+Week2
+
+UX
+Responses
+    Visceral
+    Behavioural
+    Reflective
+
+HCD-Human Centered Design
+Shared value
+       Desirability: wishes. Fill a need? client want it? Fit? appeal to them?
+       Feasibility: Technology within reach? How long will it take? Can we make it?
+       viability: Client wants to do it and you can do it, not means you have to do it. Align with business goals? Fit budget? Opportunity cost? 
+
+
+-----------------------------------------------------------------------------------------------------------------
+Quizzes: Angry bird
+	Visceral:
+             What the user think this gaming looks like at the first time. Like:
+                  "Oh, the birds are cute, their color and modelings are impressive."
+                  "Oh, the pigs are ugly and evil, let's defeat them."
+             Well, generally speaking, the visceral response is good for this game and it is impressive when the user first time sees this game.
+	Behavioural:
+             We can control which angle and how hard strength we throw the birds away. If we can successfully defeat the pigs in require time, the users will feel good - they made it. 
+             The animation of control birds flying angle and speed and the knock against with target is good, users may enjoy it will playing games. 
+	Reflective
+             Believe it or not, this game is trying to stop but cannot.
+
+        All in all, I think this game is well-designed and under good user experience and fits these three kinds of response well.
+
+----------------------------------
+Quizzes: Imagine you were hired by a cinema chain to build a Hololens application to help customers find their cinemas as they walk around Melbourne. Assess whether this project creates shared value under the desirability, feasibility, and viability lenses.
+
+Desirability: Yes, clients need this function to find a nearby cinema or high rank or any cinemas they want. This application can fit users' desire.
+
+Feasibility: Personally thinking, the technocial is not difficult, google maps and hololens can provied APIs and platform. It will not take too long with a low fail rate.
+
+Viability: I think this application fits business goals and budget.

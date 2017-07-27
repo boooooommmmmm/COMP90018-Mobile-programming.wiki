@@ -15,6 +15,25 @@ Shared value
        viability: Client wants to do it and you can do it, not means you have to do it. Align with business goals? Fit budget? Opportunity cost? 
 
 
+Problem to solution
+  Diverging thinking and converging thinking.
+    Discover - 
+    Define - Define what problem is, what actually trying to solve.
+    Develop - pototype
+    Deliver     
+
+
+Research methods
+    Looking 
+      - context is important.
+    Learning
+    Asking
+    Prototyping
+    Testing
+
+
+
+
 -----------------------------------------------------------------------------------------------------------------
 Quizzes: Angry bird
 	Visceral:

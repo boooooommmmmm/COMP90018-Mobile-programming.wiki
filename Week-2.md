@@ -46,13 +46,13 @@ Quizzes: Angry bird
                   "Oh, the birds are cute, their color and modellings are impressive."
                   "Oh, the pigs are ugly and evil, let's defeat them."
              Well, generally speaking, the visceral response is good for this game and it is impressive when the user first time sees this game.
-	Behavioural:
-             We can control which angle and how hard strength we throw the birds away. If we can successfully defeat the pigs in require time, the users will feel good - they made it. 
-             The animation of control birds flying angle and speed and the knock against with target is good, users may enjoy it will playing games. 
-	Reflective
-             Believe it or not, this game is trying to stop but cannot.
+Behavioural:
+We can control which angle and how hard strength we throw the birds away. If we can successfully defeat the pigs in require time, the users will feel good - they made it. 
+The animation of control birds flying angle and speed and the knock against with target is good, users may enjoy it will playing games. 
+Reflective
+Believe it or not, this game is trying to stop but cannot.
 
-        All in all, I think this game is well-designed and under good user experience and fits these three kinds of response well.
+All in all, I think this game is well-designed and under good user experience and fits these three kinds of response well.
 
 ----------------------------------
 <br>

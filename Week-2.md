@@ -1,36 +1,41 @@
-WEEK2
+# WEEK2
+<br>
 
-Week2
-
-UX
+### UX
 Responses
-    Visceral
-    Behavioural
-    Reflective
+* Visceral: The subconscious reaction based on appearance. {Look, Feel, Sound} (What you think when you first time see/hear/sound about it)
+* Behavioural: The reaction that stems from the ease of difficulty of use. {Function, Understandability, Usability, Physical feel}(You need to use it for a while)
+* Reflective: The reaction that derives from self-image, experience and memories.(脑补出来的)
+<br>
 
-HCD-Human Centered Design
+<br>
+
+### HCD-Human Centered Design
 Shared value
-       Desirability: wishes. Fill a need? client want it? Fit? appeal to them?
-       Feasibility: Technology within reach? How long will it take? Can we make it?
-       viability: Client wants to do it and you can do it, not means you have to do it. Align with business goals? Fit budget? Opportunity cost? 
+* Desirability: Wishes of stakeholders                          //Do they want this?
+* Feasibility: Your ability to deliver                               //Can we do this?
+* Viability: Whether you should even start the project  //Should we do this?
 
+**Double Diamond**
+[Discovery, Definition, How might we so that, Development, Delivery, Convergent x Divergent Thinking]
+<br>
 
-Problem to solution
-  Diverging thinking and converging thinking.
-    Discover - 
-    Define - Define what problem is, what actually trying to solve.
-    Develop - pototype
-    Deliver     
+**Problem to solution**
+* Discover - Insight into the problem
+* Define - Define what problem is, what actually trying to solve.
+* Develop - prototype/ potential solutions
+* Deliver - solutions that work
+<br>
+<br>
 
-
-Research methods
-    Looking 
-      - context is important.
+### Research methods
+* Looking - context is important / Ethnography, Shadowing, Video diary
     Learning
-    Asking
-    Prototyping
-    Testing
-
+* Asking - Questionnaires, interviews, contextual inquiry, guessability, experience sampling
+* Prototyping - Sketching, task flows, paper prototypes, wireframes, high fidelity prototypes
+* Testing - Common myths about reasons for not doing it, large x multiple studies,  discount usability, eye tracking
+* Putting all together - mobile HCI research, behavioural x attitudinal methods, quantitative x qualitative methods, lab x in-the-wild
+<br>
 
 
 
@@ -38,7 +43,7 @@ Research methods
 Quizzes: Angry bird
 	Visceral:
              What the user think this gaming looks like at the first time. Like:
-                  "Oh, the birds are cute, their color and modelings are impressive."
+                  "Oh, the birds are cute, their color and modellings are impressive."
                   "Oh, the pigs are ugly and evil, let's defeat them."
              Well, generally speaking, the visceral response is good for this game and it is impressive when the user first time sees this game.
 	Behavioural:
@@ -50,6 +55,8 @@ Quizzes: Angry bird
         All in all, I think this game is well-designed and under good user experience and fits these three kinds of response well.
 
 ----------------------------------
+<br>
+
 Quizzes: Imagine you were hired by a cinema chain to build a Hololens application to help customers find their cinemas as they walk around Melbourne. Assess whether this project creates shared value under the desirability, feasibility, and viability lenses.
 
 Desirability: Yes, clients need this function to find a nearby cinema or high rank or any cinemas they want. This application can fit users' desire.

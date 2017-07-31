@@ -20,6 +20,10 @@ Shared value
 **Double Diamond**
 [Discovery, Definition, How might we so that, Development, Delivery,** Convergent x Divergent Thinking**]
 <br>
+**Spiral**
+
+<br>
+<br>
 
 **Problem to solution**
 * Discover - Insight into the problem
@@ -30,7 +34,7 @@ Shared value
 <br>
 
 ### Research methods
-* Looking - context is important / Ethnography, Shadowing, Video diary
+* Looking - context is important / Ethnography - image you are users themselves / Shadowing - data management / Video diary - camera may affect the behaviour, have to let others know about it.
     Learning
 * Asking - Questionnaires, interviews, contextual inquiry, guessability, experience sampling
 * Prototyping - Sketching, task flows, paper prototypes, wireframes, high fidelity prototypes
@@ -68,3 +72,14 @@ Desirability: Yes, clients need this function to find a nearby cinema or high ra
 Feasibility: Personally thinking, the technical is not difficult, google maps and hololens can provide APIs and platform. It will not take too long with a low fail rate.
 
 Viability: I think this application fits business goals and budget.
+---------
+<br>
+
+What were the goals of this project?
+To understand how technologies are used and negotiated among family members and the influence of technology on commensality.
+Summarise the method that the authors used to collect and analyse the data:
+Ethnography
+Shadowing 
+Video diary
+What conclusion did they get to based on this research?
+Theu had explored current practices around the personal and shared devices and analyzed how they support familial conversation, provide relaxation, achieve satiety, and enable celebration, albeit not without occasional tension.

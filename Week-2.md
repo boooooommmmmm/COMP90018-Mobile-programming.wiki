@@ -37,7 +37,7 @@ Shared value
 * Looking - context is important / Ethnography - image you are users themselves / Shadowing - data management / Video diary - camera may affect the behaviour, have to let others know about it.
     Learning
 * Asking - Questionnaires, interviews, contextual inquiry, guessability, experience sampling
-* Prototyping - Sketching, task flows, paper prototypes, wireframes, high fidelity prototypes
+* Prototyping - Sketching, task flows, paper prototypes, carousel, wireframes, high fidelity prototypes
 * Testing - Common myths about reasons for not doing it, large x multiple studies,  discount usability, eye tracking
 * Putting all together - mobile HCI research, behavioural x attitudinal methods, quantitative x qualitative methods, lab x in-the-wild
 <br>

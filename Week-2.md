@@ -15,9 +15,10 @@ Shared value
 * Desirability: Wishes of stakeholders                          //Do they want this?
 * Feasibility: Your ability to deliver                               //Can we do this?
 * Viability: Whether you should even start the project  //Should we do this?
+<br>
 
 **Double Diamond**
-[Discovery, Definition, How might we so that, Development, Delivery, Convergent x Divergent Thinking]
+[Discovery, Definition, How might we so that, Development, Delivery,** Convergent x Divergent Thinking**]
 <br>
 
 **Problem to solution**
@@ -36,6 +37,9 @@ Shared value
 * Testing - Common myths about reasons for not doing it, large x multiple studies,  discount usability, eye tracking
 * Putting all together - mobile HCI research, behavioural x attitudinal methods, quantitative x qualitative methods, lab x in-the-wild
 <br>
+<br>
+<br>
+<br>
 
 
 
@@ -43,7 +47,7 @@ Shared value
 Quizzes: Angry bird
 	Visceral:
              What the user think this gaming looks like at the first time. Like:
-                  "Oh, the birds are cute, their color and modellings are impressive."
+                  "Oh, the birds are cute, their colour and modellings are impressive."
                   "Oh, the pigs are ugly and evil, let's defeat them."
              Well, generally speaking, the visceral response is good for this game and it is impressive when the user first time sees this game.
 Behavioural:
@@ -61,6 +65,6 @@ Quizzes: Imagine you were hired by a cinema chain to build a Hololens applicatio
 
 Desirability: Yes, clients need this function to find a nearby cinema or high rank or any cinemas they want. This application can fit users' desire.
 
-Feasibility: Personally thinking, the technocial is not difficult, google maps and hololens can provied APIs and platform. It will not take too long with a low fail rate.
+Feasibility: Personally thinking, the technical is not difficult, google maps and hololens can provide APIs and platform. It will not take too long with a low fail rate.
 
 Viability: I think this application fits business goals and budget.

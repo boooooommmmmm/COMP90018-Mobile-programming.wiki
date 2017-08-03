@@ -8,6 +8,7 @@ Why interview is important: it can find out human needs, context, and function r
 * Introduce yourself, the topic and the aim of the interview. How long will it take?
 * Ask participant tell them a little bit, like where they from, do they have families? -> get the context of the participants.
 <br />
+
 ### Things need to pay attention while asking questions：
 * Open - ended questions
 * Always ask why

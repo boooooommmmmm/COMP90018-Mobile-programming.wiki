@@ -34,17 +34,17 @@ Shared value
 <br>
 
 ### Research methods
-* Looking - context is important / Ethnography - image you are users themselves / Shadowing - data management / Video diary - camera may affect the behaviour, have to let others know about it.
+* Looking - context is important / Ethnography - image you are users themselves / Shadowing - data management, closely following a person over a period of time / Video diary - camera may affect the behavior, have to let others know about it.
     Learning
 * Asking - Questionnaires, interviews, contextual inquiry, guessability, experience sampling
 * Prototyping - Sketching, task flows, paper prototypes, carousel, wireframes, high fidelity prototypes
 * Testing - Common myths about reasons for not doing it, large x multiple studies,  discount usability, eye tracking
-* Putting all together - mobile HCI research, behavioural x attitudinal methods, quantitative x qualitative methods, lab x in-the-wild
+* Putting all together - mobile HCI research, behavioral x attitudinal methods, quantitative x qualitative methods, lab x in-the-wild
 <br>
 <br>
 <br>
 <br>
-
+Cultural probes (or design probes) is a technique used to inspire ideas in a design process. The aim is to elicit inspirational responses from people, in order to understand their culture, thoughts and values better, and thus stimulate designer's imaginations.
 
 
 -----------------------------------------------------------------------------------------------------------------

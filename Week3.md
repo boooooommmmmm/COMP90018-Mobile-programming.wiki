@@ -33,7 +33,7 @@ Why interview is important: it can find out human needs, context, and function r
 <br />
 
 ### How to let information make sense.
-Organize
-Classify
-converge questions
-start prototyping
+Organize<br />
+Classify<br />
+converge questions<br />
+start prototyping<br />

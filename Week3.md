@@ -1,21 +1,37 @@
-### Waves of Mobile Computing
+## Waves of Mobile Computing
 <br />
 Seven waves of mobile computing.
 <br />
 
-Portability: Making computers small enough to move easily.
+### Portability: 
 
-Miniaturisation: Making computers can be carried wherever we go.  The devices each had their own operating systems, optimized for their particular screen sizes and input capabilities, and a suite of standard applications for calendars, 
+Making computers small enough to move easily.
 
-Connectivity: Allow users to be online and communicate via wireless data networks. Mobile phones become the main stream. The appearance of WAP (Wireless Application Protocol). In 1991, Global System for Mobile Communications (GSM) included the Short Message Service (SMS). 
+### Miniaturisation: 
 
-Convergence: Bringing device types together. One device can provide multiple functionalities.
+Making computers can be carried wherever we go.  The devices each had their own operating systems, optimized for their particular screen sizes and input capabilities, and a suite of standard applications for calendars, 
 
-Divergence: Focused on specialized functionality.
+### Connectivity: 
 
-Apps: Making mobile phones into general purpose mobile computers.
+Allow users to be online and communicate via wireless data networks. Mobile phones become the main stream. The appearance of WAP (Wireless Application Protocol). In 1991, Global System for Mobile Communications (GSM) included the Short Message Service (SMS). 
 
-Digital Ecosystems: Pervasive and interrelated technologies working together.
+### Convergence: 
+
+Bringing device types together. One device can provide multiple functionalities (PDA and phone together). Smartphones.
+The second phase of convergence combined mobile phones with various rich media capabilities.
+
+### Divergence: 
+
+Focused on specialized functionality. PSP/iPod
+Having a wide range of good specialised tools is better than a general one that does not perform any task particularly well
+
+### Apps: 
+
+Making mobile phones into general purpose mobile computers.
+
+### Digital Ecosystems: 
+
+Pervasive and interrelated technologies working together.
 
 4C Framework: A way to analyze and understand existing digital ecosystems and design new ones.
 

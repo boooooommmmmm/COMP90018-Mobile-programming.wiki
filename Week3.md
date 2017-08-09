@@ -38,9 +38,13 @@ Pervasive and interrelated technologies working together.
 [Communality, Collaboration, Continuity, Complementarity]
 
 Communality: Sequential interaction involving several users.
+
 Collaboration: Simultaneous interation by many users.
+
 Continuity: Sequential interaction involving several artifacts.
+
 Complementarity: Simultaneous interaction with multiple artifacts.
+
 Each of them has 2 principles.
 
 Case Studies

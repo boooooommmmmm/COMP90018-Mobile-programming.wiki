@@ -33,19 +33,29 @@ Making mobile phones into general purpose mobile computers.
 
 Pervasive and interrelated technologies working together.
 
-4C Framework: A way to analyze and understand existing digital ecosystems and design new ones.
+
+### 4C Framework
+
+A way to analyze and understand existing digital ecosystems and design new ones.
+
 
 [Communality, Collaboration, Continuity, Complementarity]
 
-Communality: Sequential interaction involving several users.
+**Communality**: Sequential interaction involving several users.
 
-Collaboration: Simultaneous interation by many users.
+**Collaboration**: Simultaneous interation by many users.
 
-Continuity: Sequential interaction involving several artifacts.
+**Continuity**: Sequential interaction involving several artifacts.
 
-Complementarity: Simultaneous interaction with multiple artifacts.
+**Complementarity**: Simultaneous interaction with multiple artifacts.
 
 Each of them has 2 principles.
+
+
+|              | Many Users                                                                                                                                                                                 | Many artifacts                                                                                                                                          |
+|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| sequential   | **Communality**  <br/>  1. **Personalization** <br/>  the artifact is personalized to each user <br/>  2. **Generalization** <br/>  the artifact allows different users to immediately interact without any knowledge of their identity | **Continuity** <br/>   1. **synchronization** <br/>  a user’s data is synchronized across artifacts <br/>  2. **migration** <br/>  the state of a user’s activity is migrated from one artifact to another |
+| simultaneous | **Collaboration** <br/> 1. **division** <br/>  the artifact is divided into independent sections and each user can interact with it simultaneously <br/>  2. **merging** <br/>  the artifact merges all users’ interaction                  | **Complementarity**  <br/> 1. **extension**  <br/>  interaction with an artifact is extended to  another  <br/> 2. **remote control** <br/>  one artifact is used to control another                       |
 
 Case Studies
 
